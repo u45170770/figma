@@ -1,0 +1,20 @@
+.contact-details {
+    margin: 20px 0;
+  }
+  
+  .detail-group {
+    margin-bottom: 15px;
+  }
+  
+  .detail-group label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .detail-group p {
+    color: #666;
+    line-height: 1.5;
+  }
+  
